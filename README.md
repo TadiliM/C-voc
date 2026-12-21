@@ -246,4 +246,4 @@ Chaque pull request déclenche GitHub Actions :
 | | Rôle |
 |---|---|
 | Ahmed Ladhari (ISIMA, systèmes embarqués) | firmware ESP32, librairie d'outils, protocole, mesures |
-| Binôme (ENSIIE, génie logiciel) | appli PC, intégration LLM et voix, tests, CI |
+| Mohamed Tadili (ENSIIE, génie logiciel) | appli PC, intégration LLM et voix, tests, CI |
