@@ -82,7 +82,7 @@ La spécification complète est dans [`protocol/spec.md`](protocol/spec.md). En 
 ```json
 {
   "device_id": "esp32-salon",
-  "protocol": "1.0",
+  "protocol": "0.1",
   "tools": [
     {
       "name": "lire_temperature",
@@ -163,18 +163,18 @@ Environ 25 € au total :
 **Prérequis** : Docker, CMake ≥ 3.20, un compilateur C++20, PlatformIO, et les modèles à télécharger dans `models/` (Qwen2.5 3B Instruct en GGUF Q4, whisper `base`).
 
 ```bash
-# 1. Lancer le serveur MQTT
+# 1. on lance le serveur MQTT
 docker compose up -d
 
-# 2. Compiler l'appli PC
+# 2. on compile l'appli PC
 cmake -S host -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 
-# 3. Flasher une carte (Wi-Fi à renseigner dans firmware/include/secrets.h,
-#    à copier depuis secrets.example.h, ce fichier n'est pas versionné)
+# 3. on flashe une carte (avant, copie secrets.example.h en firmware/include/secrets.h
+#    et mets-y ton Wi-Fi, t'inquiète il est pas versionné)
 cd firmware && pio run -t upload
 
-# 4. Lancer C-voc
+# 4. et c parti
 ./build/cvoc --model models/qwen2.5-3b-instruct-q4_k_m.gguf \
              --whisper models/ggml-base.bin \
              --broker localhost:1883

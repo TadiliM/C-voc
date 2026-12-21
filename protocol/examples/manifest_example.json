@@ -1,0 +1,29 @@
+{
+  "protocol": "0.1",
+  "device_id": "esp32-salon",
+  "fw_version": "0.1.0",
+  "tools": [
+    {
+      "name": "lire_temperature",
+      "description": "Température ambiante",
+      "params": {},
+      "returns": { "type": "float", "unit": "°C" }
+    },
+    {
+      "name": "allumer_led",
+      "description": "Allume ou éteint la LED",
+      "params": {
+        "etat": { "type": "bool", "description": "true pour allumer" }
+      },
+      "returns": { "type": "bool" }
+    },
+    {
+      "name": "regler_servo",
+      "description": "Oriente le servo",
+      "params": {
+        "angle": { "type": "int", "min": 0, "max": 180, "unit": "°", "description": "Angle visé" }
+      },
+      "returns": { "type": "int", "unit": "°" }
+    }
+  ]
+}
