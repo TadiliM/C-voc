@@ -1,0 +1,29 @@
+# trucs générés par la compil, on s'en fiche
+build/
+cmake-build-*/
+out/
+*.o
+*.a
+*.so
+*.exe
+
+# le bazar de PlatformIO
+firmware/.pio/
+firmware/.vscode/
+
+# secrets (Wi-Fi, adresse MQTT) : à JAMAIS push
+firmware/include/secrets.h
+
+# modèles IA, bcp trop lourds pr Git
+models/
+*.gguf
+*.bin
+
+# fichiers perso des éditeurs / de l'OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# mesures brutes, c juste du tmp
+bench/raw/

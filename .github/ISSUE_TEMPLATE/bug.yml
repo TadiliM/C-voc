@@ -1,0 +1,36 @@
+name: Bug
+description: Quelque chose ne marche pas comme prévu
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: partie
+    attributes:
+      label: Partie concernée
+      options:
+        - Firmware ESP32
+        - Appli PC
+        - Protocole
+        - CI / outils
+    validations:
+      required: true
+  - type: textarea
+    id: reproduire
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Brancher la carte esp32-salon
+        2. Dire « mets le servo à 90 degrés »
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce qui devait se passer / ce qui s'est passé
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs ou messages MQTT
+      render: text

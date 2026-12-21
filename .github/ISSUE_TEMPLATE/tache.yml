@@ -1,0 +1,49 @@
+name: Tâche du planning
+description: Une tâche du planning (T01, T02…), avec ce qu'elle livre et ce qu'elle attend
+title: "[T??] "
+labels: ["tâche"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: ID de la tâche
+      placeholder: T08
+    validations:
+      required: true
+  - type: dropdown
+    id: qui
+    attributes:
+      label: Qui
+      options:
+        - Ahmed
+        - Binôme
+        - Les deux
+    validations:
+      required: true
+  - type: textarea
+    id: objectif
+    attributes:
+      label: Ce qu'il faut faire
+      description: Le résultat attendu, en quelques lignes
+    validations:
+      required: true
+  - type: input
+    id: depend
+    attributes:
+      label: Dépend de
+      placeholder: T07, L05
+  - type: input
+    id: livrable
+    attributes:
+      label: Livrable produit pour l'autre (si il y en a un)
+      placeholder: L06 — firmware/lib/tool_registry/, à publier le 30/12
+  - type: textarea
+    id: fini
+    attributes:
+      label: C'est fini quand…
+      description: Critères concrets pour fermer l'issue
+      value: |
+        - [ ]
+        - [ ] La CI passe
+    validations:
+      required: true
